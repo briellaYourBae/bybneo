@@ -1,6 +1,23 @@
-# BrieLLa Portfolio
+# BrieLLa Portfolio — Neo-Brutalism
 
-Migrasi website portfolio BrieLLa dari HTML/CSS/JavaScript ke React, Vite, dan Tailwind CSS.
+Versi bertema **Neo-Brutalism** dari website portfolio BrieLLa.
+
+## Latar belakang
+
+Seluruh isi/konten proyek ini berasal dari website berikut:
+
+- https://briellayourbae.github.io/bybv2/
+
+Perbedaan utamanya **hanya pada tema**: tampilan diubah menjadi gaya Neo-Brutalism.
+Konten (teks, bagian, dan data) mengikuti web sumber, lalu diimplementasikan ulang
+menggunakan React, Vite, dan Tailwind CSS.
+
+## Transparansi: bantuan AI
+
+Proyek ini dibuat dengan bantuan **OpenCode** (AI coding agent) sebagai bagian dari
+mencoba fitur OpenCode. Kami mencantumkan ini secara terbuka: kode dan dokumentasi
+dikerjakan bersama OpenCode, sedangkan konten, arah desain, dan keputusan akhir
+tetap berasal dari pemilik proyek.
 
 ## Menjalankan
 
